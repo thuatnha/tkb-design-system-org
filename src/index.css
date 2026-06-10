@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  /* Override default slate colors to match Ticketbox components */
+  --color-slate-950: #181a1f;    /* Figma App background */
+  --color-slate-900: #31353e;    /* Ticketbox Gray 800 (Card background) */
+  --color-slate-800: #414652;    /* Ticketbox Gray 700 (Border/Secondary line color) */
+  --color-slate-700: #606777;    /* Ticketbox Gray 500 */
+  --color-slate-600: #64646d;    /* Sub-text / disabled state */
+  --color-slate-500: #808089;    /* Ticketbox Gray 400 */
+  --color-slate-400: #a6a6b0;    /* Ticketbox Gray 300 */
+  --color-slate-300: #c2c2ca;
+  --color-slate-200: #e3e3e6;
+  --color-slate-100: #f4f4f5;
+
+  /* Ticketbox Brand Greens */
+  --color-brand-50: #eefdf4;
+  --color-brand-100: #dcfce7;
+  --color-brand-200: #bbf7d0;
+  --color-brand-300: #86efac;
+  --color-brand-400: #4fd48f;
+  --color-brand-500: #2dc275;    /* Ticketbox Brand Green (Green 500) */
+  --color-brand-600: #26a362;
+  --color-brand-700: #1e824e;
+
+  /* Semantic Theme colors */
+  --color-dark-bg: #181a1f;       /* Main page background */
+  --color-dark-surface: #27272a;  /* Sub-header background */
+  --color-dark-card: #31353e;     /* Card background */
+  --color-dark-border: #414652;   /* Border color */
+}
+
+@layer base {
+  body {
+    background-color: var(--color-dark-bg);
+    color: #f4f4f5;
+  }
+}
+
+@utility scrollbar-none {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none;    /* Firefox */
+  &::-webkit-scrollbar {
+    display: none;          /* Chrome, Safari and Opera */
+  }
+}
+
